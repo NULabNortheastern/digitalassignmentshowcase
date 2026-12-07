@@ -1,0 +1,35 @@
+<h1>Introduction to Video Production and Editing</h1>
+
+An introduction to the fundamentals of video production and video editing using CapCut Video Editor.
+
+<h2>Individual Class Info</h2>
+
+LIDIS52134: 
+<br>
+Professor Catherine Brown
+<br>
+Spring 2026
+
+<h2>Summary of Module</h2>
+
+The first is an asynchronous class that covers the fundamentals of video production and best practices. The second class will cover the basics of using CapCup video editor, relevant examples, and  a hands-on activity editing videos during class. 
+
+<h2>Learning Goals and Objectives</h2>
+
+* Understand the steps in video production
+* Learn how to avoid common pitfalls in production of video essays
+* Learn how to use CapCut video editor for basic video editing tasks 
+
+<h2>Documents for Module</h2>
+
+[Slides (PDF)]()
+
+[Video Editing Slides (Google Slides, includes alt text)](https://docs.google.com/presentation/d/1PQaBEvx1rA2GdRsOfmCgE1XsXIi7reS5aZamS4JcxEE/edit?slide=id.g5e26dbfb1b_0_34#slide=id.g5e26dbfb1b_0_34)
+
+[Example Media]()
+
+[Data Privacy Handout](https://docs.google.com/document/d/1jeJUWeRzk4P9e7kNMehdyXmBn8Fdssj-AtKBV0xITN8/edit?usp=sharing)
+
+<h2>DITI Consultations</h2>
+
+Sayyara Poliferno and Reba Dickson

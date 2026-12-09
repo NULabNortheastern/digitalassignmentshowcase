@@ -8,7 +8,7 @@ LIDIS52134:
 <br>
 Professor Catherine Brown
 <br>
-Spring 2026
+Spring 2027
 
 <h2>Summary of Module</h2>
 
@@ -24,7 +24,9 @@ The first is an asynchronous class that covers the fundamentals of video product
 
 [Slides (PDF)]()
 
-[Video Editing Slides (Google Slides, includes alt text)](https://docs.google.com/presentation/d/1PQaBEvx1rA2GdRsOfmCgE1XsXIi7reS5aZamS4JcxEE/edit?slide=id.g5e26dbfb1b_0_34#slide=id.g5e26dbfb1b_0_34)
+Day 1 - [Introduction to production of video essays (Google Slides, includes alt text)](https://docs.google.com/presentation/d/1PQaBEvx1rA2GdRsOfmCgE1XsXIi7reS5aZamS4JcxEE/edit?slide=id.g5176e04a14_0_0#slide=id.g5176e04a14_0_0)
+
+Day 2 - [Video Production and Editing](https://docs.google.com/presentation/d/12gjsREU0mMsYgiK5UKiPmlIBdj87DErmcgr9JLGRCo4/edit?slide=id.g5176e04a14_0_0#slide=id.g5176e04a14_0_0)
 
 [Example Media]()
 

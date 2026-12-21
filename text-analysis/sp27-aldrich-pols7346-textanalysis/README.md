@@ -23,12 +23,11 @@ This module goes over computational text analysis for a corpus of texts. The mod
 
 ## Documents for Module
 
-### [Slides (PDF)]()
+### [Slides (PDF)](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/text-analysis/sp27-aldrich-pols7346-textanalysis/SP27_Aldrich_Resilient%20Cities_Text%20Analysis_Slides.pdf)
 
 ### [Slides (Google Slides, includes alt text)](https://docs.google.com/presentation/d/1FtCEf9Nk82zYpMnw6AhD-5k6kInGg3s825iDX68xJXk/edit?usp=sharing)
 
 ### [Corpora](https://drive.google.com/drive/folders/1MCumXfLezOPpS8R4lo0RVRign8JLKZQ4?usp=drive_link)
-
 
 ### [Accessibility in Digital Content Handout](https://docs.google.com/document/d/1XAVk4nWyMzH2dEcxUuCb60kAogkYmLZ3nD0WiE0wFdo/edit?usp=sharing)
 

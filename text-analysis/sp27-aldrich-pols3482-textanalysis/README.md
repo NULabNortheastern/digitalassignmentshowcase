@@ -23,25 +23,25 @@ This module goes over computational text analysis for a corpus of texts. The mod
 
 ## Documents for Module
 
-### [Slides (PDF)]()
+### [Slides (PDF)](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/text-analysis/sp27-aldrich-pols3482-textanalysis/SP27_Aldrich_East%20Asian%20Politics_Text%20Analysis_Slides.pdf)
 
 ### [Slides (Google Slides, includes alt text)](https://docs.google.com/presentation/d/1Lvy6BCNgM24jKsVy8-qs7dvQGYDRJ5DIYCcHRZUTOUI/edit?usp=sharing)
 
 ### [Corpora](https://drive.google.com/drive/folders/1xCY2TpRvdYbpjZa-9MCSe5IGSkryEVTl?usp=sharing)
 
-### [Accessibility Handout](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/handouts/general/Handout-Accessibility_in_Digital_Content.pdf)
+### [Accessibility in Digital Content Handout](https://docs.google.com/document/d/1XAVk4nWyMzH2dEcxUuCb60kAogkYmLZ3nD0WiE0wFdo/edit?usp=sharing)
 
-### [Copyright & Fair Use Handout](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/handouts/general/Copyright-Fair-Use.pdf)
+### [Copyright & Fair Use Handout](https://docs.google.com/document/d/1oU4Ma9yelOsQ6f8OM2NiQkDG5T5pAKzyS_B8PsThqIQ/edit?usp=sharing)
 
-### [Corpus Building Handout](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/handouts/text-analysis/Handout-Corpus_Building.pdf)
+### [Corpus Building Handout](https://docs.google.com/document/d/1yZusN_dT6klbWjRPb4TaGTLb2lNVVjX3KOwmlsr3RhE/edit?usp=sharing)
 
-### [Links and Resources for Text Analysis Handout](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/handouts/text-analysis/Handout-Links_Resources.pdf)
+### [Links and Resources for Text Analysis Handout](https://docs.google.com/document/d/1OvlTJqOOigcZ4sG1Ervv9S-fMDIWaR-89L1ydJMdvGs/edit?usp=sharing)
 
-### [Lexos Handout](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/handouts/text-analysis/Handout-Lexos.pdf)
+### [Lexos Handout](https://docs.google.com/document/d/1l2KHis_PB3Va_qv76jNKEbUGY2a3TPHK5VoDPIuxqXk/edit?usp=sharing)
 
-### [Voyant Handout](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/handouts/text-analysis/Handout-Voyant.pdf)
+### [Voyant Handout](https://docs.google.com/document/d/1deB2QSBlajzLpxQS71uwVOzjly7GxXjktTVW6xuyf1A/edit?usp=sharing)
 
-### [DataBasic Suite Handout](https://github.com/NULabNortheastern/digitalassignmentshowcase/blob/main/handouts/text-analysis/Handout-DataBasic_Suite.pdf)
+### [DataBasic Suite Handout](https://docs.google.com/document/d/1cXD42zsiZRBOSRp9TaTm5ayaezAI5FcRvSVuv1W-uFo/edit?usp=sharing)
 
 
 

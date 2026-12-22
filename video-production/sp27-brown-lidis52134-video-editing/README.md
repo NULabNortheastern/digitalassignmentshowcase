@@ -24,7 +24,7 @@ The first is an asynchronous class that covers the fundamentals of video product
 
 Asynchronous class materials:
     
-   * [Video Instructions](https://drive.google.com/file/d/1DN7_2WyvWQVkB1zuFqpjIfZqgNuRcI_E/view?usp=sharing)
+   * [Video Instructions](https://drive.google.com/file/d/1rl5WvU_vZo2RBiEi2-qklz4kAIyqYtnQ/view?usp=sharing)
    * [Asynchronous Google Slides, includes alt text](https://docs.google.com/presentation/d/1PQaBEvx1rA2GdRsOfmCgE1XsXIi7reS5aZamS4JcxEE/edit?slide=id.g5176e04a14_0_0#slide=id.g5176e04a14_0_0) 
 
  

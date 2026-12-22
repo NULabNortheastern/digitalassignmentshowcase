@@ -22,13 +22,14 @@ The first is an asynchronous class that covers the fundamentals of video product
 
 <h2>Documents for Module</h2>
 
-[Slides (PDF)]()
+Asynchronous class materials:
+    
+   * [Video Instructions](https://drive.google.com/file/d/1DN7_2WyvWQVkB1zuFqpjIfZqgNuRcI_E/view?usp=sharing)
+   * [Asynchronous Google Slides, includes alt text](https://docs.google.com/presentation/d/1PQaBEvx1rA2GdRsOfmCgE1XsXIi7reS5aZamS4JcxEE/edit?slide=id.g5176e04a14_0_0#slide=id.g5176e04a14_0_0) 
 
-Day 1 - [Introduction to production of video essays (Google Slides, includes alt text)](https://docs.google.com/presentation/d/1PQaBEvx1rA2GdRsOfmCgE1XsXIi7reS5aZamS4JcxEE/edit?slide=id.g5176e04a14_0_0#slide=id.g5176e04a14_0_0)
+ 
+Syncronous Class Materials - [Video Production and Editing](https://docs.google.com/presentation/d/12gjsREU0mMsYgiK5UKiPmlIBdj87DErmcgr9JLGRCo4/edit?slide=id.g5176e04a14_0_0#slide=id.g5176e04a14_0_0)
 
-Day 2 - [Video Production and Editing](https://docs.google.com/presentation/d/12gjsREU0mMsYgiK5UKiPmlIBdj87DErmcgr9JLGRCo4/edit?slide=id.g5176e04a14_0_0#slide=id.g5176e04a14_0_0)
-
-[Example Media]()
 
 [Data Privacy Handout](https://docs.google.com/document/d/1jeJUWeRzk4P9e7kNMehdyXmBn8Fdssj-AtKBV0xITN8/edit?usp=sharing)
 
